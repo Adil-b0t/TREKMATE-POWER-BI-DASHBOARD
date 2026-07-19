@@ -1,4 +1,4 @@
-# MahaTrails — Power BI Analytics Dashboard
+# TREKMATE — Power BI Analytics Dashboard
 
 An interactive Power BI dashboard analyzing trekking bookings across Maharashtra, built on a Python-generated synthetic dataset of ~8,500 records. The dashboard tracks bookings, revenue, customer demographics, and trek performance across districts, seasons, and difficulty levels.
 
@@ -38,7 +38,7 @@ A drill-down table page listing every trek with district, difficulty, trek type,
 
 | File | Description |
 |---|---|
-| `MahaTrails_Dashboard.pbix` | Full Power BI project file (open in Power BI Desktop) |
+| `TREKMATE_Dashboard.pbix` | Full Power BI project file (open in Power BI Desktop) |
 | `screenshots/` | Dashboard preview images |
 
 ## Author
